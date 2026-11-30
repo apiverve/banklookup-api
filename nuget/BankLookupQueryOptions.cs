@@ -53,7 +53,7 @@ namespace APIVerve.API.BankLookup
         public string Lei { get; set; }
 
         /// <summary>
-        /// Website domain, URL or email address of the institution
+        /// Website domain, URL or email address of the institution. Consumer domains of the largest banks (chase.com, citi.com, tdbank.com, schwab.com) resolve as well as the domain the regulator lists
         /// </summary>
         [JsonProperty("domain")]
         public string Domain { get; set; }
