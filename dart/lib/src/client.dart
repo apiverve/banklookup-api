@@ -56,7 +56,7 @@ final _formatPatterns = {
 /// * [routing] - Nine-digit ABA routing number [minLength: 9, maxLength: 9]
 /// * [swift] - SWIFT/BIC code (8 or 11 characters); non-US codes answer from our SWIFT directory [minLength: 8, maxLength: 11]
 /// * [lei] - Legal Entity Identifier (20 characters) [minLength: 20, maxLength: 20]
-/// * [domain] - Website domain, URL or email address of the institution [maxLength: 253]
+/// * [domain] - Website domain, URL or email address of the institution. Consumer domains of the largest banks (chase.com, citi.com, tdbank.com, schwab.com) resolve as well as the domain the regulator lists [maxLength: 253]
 /// * [iban] - IBAN; names the bank where the IBAN carries a BIC-style bank code (GB, IE, NL and others) [maxLength: 42]
 /// * [state] - Two-letter US state of the headquarters, to narrow a name search [minLength: 2, maxLength: 2]
 /// * [type] - Narrow a name search to one institution type
