@@ -4,6 +4,6 @@ require_relative "apiverve_banklookup/client"
 
 module APIVerve
   module Banklookup
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
