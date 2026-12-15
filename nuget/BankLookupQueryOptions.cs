@@ -95,7 +95,7 @@ namespace APIVerve.API.BankLookup
         public bool? Branches { get; set; }
 
         /// <summary>
-        /// Maximum institutions to return (1-50)
+        /// Maximum institutions to return (1-50); free plans get up to 5
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
