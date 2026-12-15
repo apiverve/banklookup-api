@@ -63,7 +63,7 @@ final _formatPatterns = {
 /// * [status] - active, inactive (merged, failed or closed) or any; any searches active institutions first and falls back to closed ones
 /// * [country] - Two-letter country code; a non-US country searches banks by name in our SWIFT directory [minLength: 2, maxLength: 2]
 /// * [branches] - Include the branch list for the first five institutions
-/// * [limit] - Maximum institutions to return (1-50) [min: 1, max: 50]
+/// * [limit] - Maximum institutions to return (1-50); free plans get up to 5 [min: 1, max: 50]
 class BanklookupClient {
   final String apiKey;
   final String baseUrl;
