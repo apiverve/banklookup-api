@@ -145,7 +145,7 @@ paths:
           schema:
             type: integer
           required: false
-          description: Maximum institutions to return (1-50)
+          description: Maximum institutions to return (1-50); free plans get up to 5
           example: 10
       responses:
         '200':
